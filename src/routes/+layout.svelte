@@ -42,7 +42,7 @@
 		content="Pizza Size Price Calculator with two differently sized pepperoni pizzas and the words Compare pizza deals."
 	/>
 	<meta name="color-scheme" content="light only" />
-	<meta name="theme-color" content="#FEF3C6" />
+	<meta name="theme-color" content="#FDF8E8" />
 
 	<link rel="canonical" href="https://pizza.michaelbonner.dev/" />
 	<script type="application/ld+json">
@@ -80,6 +80,42 @@
 		}
 	</script>
 </svelte:head>
+
+<div
+	aria-hidden="true"
+	class="pointer-events-none fixed inset-0 -z-10 overflow-hidden print:hidden"
+>
+	<svg
+		viewBox="0 0 360 360"
+		class="absolute -top-20 -right-20 size-80 sm:-top-16 sm:-right-16 sm:size-[26rem]"
+		fill="none"
+	>
+		<path d="M180 180 L180 28 A152 152 0 0 1 311.6 104 Z" fill="#f59e0b" fill-opacity="0.1" />
+		<g stroke="#92400e" stroke-opacity="0.16" stroke-width="1.25">
+			<circle cx="180" cy="180" r="152" stroke-dasharray="6 6" />
+			<circle cx="180" cy="180" r="118" />
+			<circle cx="180" cy="180" r="88" stroke-dasharray="4 4" />
+			<line x1="180" y1="18" x2="180" y2="342" stroke-opacity="0.1" />
+			<line x1="18" y1="180" x2="342" y2="180" stroke-opacity="0.1" />
+			<circle cx="180" cy="180" r="3" fill="#92400e" fill-opacity="0.2" />
+		</g>
+	</svg>
+
+	<svg
+		viewBox="0 0 360 360"
+		class="absolute -bottom-24 -left-24 size-80 sm:-bottom-20 sm:-left-20 sm:size-[26rem]"
+		fill="none"
+	>
+		<path d="M180 180 L300 180 A120 120 0 0 1 240 283.9 Z" fill="#ea580c" fill-opacity="0.08" />
+		<g stroke="#92400e" stroke-opacity="0.16" stroke-width="1.25">
+			<circle cx="180" cy="180" r="144" />
+			<circle cx="180" cy="180" r="108" stroke-dasharray="5 5" />
+			<circle cx="180" cy="180" r="72" />
+			<line x1="36" y1="180" x2="324" y2="180" stroke-opacity="0.1" />
+			<line x1="180" y1="36" x2="180" y2="324" stroke-opacity="0.1" />
+		</g>
+	</svg>
+</div>
 
 <main class="px-4 sm:px-8">
 	<div class="mx-auto max-w-7xl py-8">

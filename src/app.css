@@ -21,11 +21,9 @@
 	}
 
 	body {
-		@apply bg-amber-100;
-		background-image: url('/pizza-bg.webp');
-		background-size: cover;
-		background-position: center;
-		background-repeat: no-repeat;
+		background-color: #fdf8e8;
+		background-image: radial-gradient(rgb(146 64 14 / 0.14) 1px, transparent 1px);
+		background-size: 28px 28px;
 	}
 
 	button {
